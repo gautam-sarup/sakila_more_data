@@ -10,6 +10,8 @@ http://www.etl-tools.com
 
 */
 
+ALTER SESSION SET CURRENT_SCHEMA = SAKILA;
+
 -- Delete data
 alter session set NLS_DATE_FORMAT='yyyy-mm-dd hh24:mi:ss    ';
 ALTER TABLE staff DROP CONSTRAINT fk_staff_address;

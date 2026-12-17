@@ -10,6 +10,8 @@ http://www.etl-tools.com / http://www.datageekery.com
 
 */
 
+SET CURRENT SCHEMA SAKILA;
+
 -- Delete data
 ALTER TABLE staff DROP CONSTRAINT fk_staff_address;
 ALTER TABLE staff DROP CONSTRAINT fk_staff_store;
