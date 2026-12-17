@@ -1,0 +1,2 @@
+pip install faker
+python generate_sakila_data.py --customers 5000 --rentals 25000 --out schemas/sakila-extra-data.sql
